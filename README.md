@@ -1,9 +1,9 @@
-# AADrive
+# X3Pro
 
 **Android Auto for cars whose screen only speaks CarbitLink / EasyConnection
 or QDLink — wirelessly, or over a cable.**
 
-AADrive runs on your phone. It starts a local Android Auto session and sends
+X3Pro runs on your phone. It starts a local Android Auto session and sends
 it to the car's factory head unit, which never speaks Android Auto itself —
 only its own phone-mirroring protocol. Touches on the car screen go back to
 Android Auto. No dongle, no extra hardware.
@@ -29,7 +29,7 @@ Audio reaches the car over its Bluetooth, the same path Android Auto uses.
 
 ## Will it work in my car?
 
-AADrive targets head units that use **CarbitLink**, **EasyConnection** or
+X3Pro targets head units that use **CarbitLink**, **EasyConnection** or
 **QDLink** (often shown on the car as a "phone link" app). That covers many
 units from Geely, Chery, Jetour, BAIC, JAC, GAC, Proton and similar. It is
 not possible to guarantee a specific car without testing — if you try it,
@@ -50,9 +50,9 @@ The app walks you through this the first time:
 4. Connect:
    - **Wireless:** tap **Connect wirelessly**, pick your car, and keep the car
      screen on its phone-link page.
-   - **Cable:** plug the phone into the car and choose AADrive (and *Always*).
+   - **Cable:** plug the phone into the car and choose X3Pro (and *Always*).
 
-Every drive after that: plug in, or open AADrive and it finds your car.
+Every drive after that: plug in, or open X3Pro and it finds your car.
 
 ## Ground rules
 
@@ -84,7 +84,7 @@ build.
 
 ## Credits & license
 
-AADrive is a fork of [**CarAALink**](https://github.com/JObersi10/CarAALink),
+X3Pro is a fork of [**CarAALink**](https://github.com/JObersi10/CarAALink),
 and builds on its Android Auto receiver and CarbitLink work.
 
 Licensed under **GPL-3.0** — see [LICENSE](LICENSE). As a derived work, this
