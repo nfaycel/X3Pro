@@ -1,0 +1,8 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <!-- Generic "video player" glyph: rounded screen with a play triangle cut out. -->
+    <path android:fillColor="@android:color/white"
+        android:fillType="evenOdd"
+        android:pathData="M5,4 L19,4 A3,3 0 0 1 22,7 L22,17 A3,3 0 0 1 19,20 L5,20 A3,3 0 0 1 2,17 L2,7 A3,3 0 0 1 5,4 Z M10,8.5 L10,15.5 L15.5,12 Z" />
+</vector>
